@@ -13,8 +13,8 @@ Also fluent in **Angular**, **React**, and **Python** for AI integrations and au
 
 ## Projects
 
-- [spring-error-suite](https://github.com/Damianp99/spring-error-suite) — modular Spring Boot error handling suite: centralized error catalog (`spring-error-catalog`), RFC 9457 Problem Details handler (`spring-rest-error-handler`), Micrometer/OpenTelemetry observability (`spring-error-observability`), and runnable demo (`spring-error-demo`)
-- [springboot-base](https://github.com/Damianp99/springboot-base) — lightweight library for standardized CRUD logic in Spring Boot (generic controller/service layers, DTO mapping, pagination)
+- [spring-error-suite](https://github.com/Damianp99/spring-error-suite): modular Spring Boot error handling suite: centralized error catalog (`spring-error-catalog`), RFC 9457 Problem Details handler (`spring-rest-error-handler`), Micrometer/OpenTelemetry observability (`spring-error-observability`), and runnable demo (`spring-error-demo`)
+- [springboot-base](https://github.com/Damianp99/springboot-base): lightweight library for standardized CRUD logic in Spring Boot (generic controller/service layers, DTO mapping, pagination)
 
 ## Connect
 
